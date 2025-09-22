@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles */
+@layer base {
+    body {
+        @apply bg-white text-gray-900;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+/* Custom component styles */
+@layer components {
+    .btn {
+        @apply inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors focus-visible:outline-none disabled:opacity-50 disabled:pointer-events-none;
+    }
+
+    .btn-primary {
+        @apply bg-blue-600 text-white hover:bg-blue-700 px-4 py-2;
+    }
+
+    .btn-secondary {
+        @apply bg-gray-200 text-gray-900 hover:bg-gray-300 px-4 py-2;
+    }
+}
+
+/* Custom utilities */
+@layer utilities {
+    .loading-spinner {
+        animation: spin 1s linear infinite;
+    }
+}
